@@ -1,0 +1,607 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap');
+
+/* CONFIGURAÇÕES GERAIS */
+
+:root {
+    --preto: #171412;
+    --dourado: #c6a46d;
+    --bege: #f5efe7;
+    --branco: #ffffff;
+    --cinza: #666666;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 100px;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: var(--branco);
+    color: var(--preto);
+    line-height: 1.7;
+}
+
+h1, h2, h3 {
+    font-family: 'Playfair Display', serif;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+img {
+    width: 100%;
+    display: block;
+    object-fit: cover;
+}
+
+section {
+    padding: 100px 8%;
+}
+
+section h2 {
+    font-size: clamp(32px, 5vw, 46px);
+    margin: 15px 0 20px;
+}
+
+.subtitulo {
+    color: var(--dourado);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+/* CABEÇALHO */
+
+.cabecalho {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 6%;
+    background-color: var(--preto);
+    color: var(--branco);
+    box-shadow: 0 3px 15px #00000020;
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 32px;
+    color: var(--dourado);
+    letter-spacing: 4px;
+    line-height: 1.2;
+}
+
+.logo span {
+    display: block;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 9px;
+    letter-spacing: 3px;
+    text-align: center;
+}
+
+nav {
+    display: flex;
+    gap: 28px;
+}
+
+nav a {
+    font-size: 13px;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: var(--dourado);
+}
+
+.menu-toggle {
+    display: none;
+    background: transparent;
+    color: var(--branco);
+    border: none;
+    font-size: 30px;
+    cursor: pointer;
+}
+
+/* BOTÕES */
+
+.btn-agendar,
+.btn-principal,
+.btn-secundario {
+    display: inline-block;
+    padding: 15px 28px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    border: 1px solid var(--dourado);
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-principal,
+.btn-agendar {
+    background-color: var(--dourado);
+    color: var(--preto);
+}
+
+.btn-principal:hover,
+.btn-agendar:hover {
+    background-color: #ae8b54;
+    transform: translateY(-3px);
+}
+
+.btn-secundario {
+    background: transparent;
+    color: var(--branco);
+}
+
+.btn-secundario:hover {
+    background-color: var(--branco);
+    color: var(--preto);
+}
+
+/* BANNER PRINCIPAL */
+
+.hero {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    background-color: #302722;
+    background-image:
+        linear-gradient(
+            90deg,
+            rgba(0, 0, 0, 0.80),
+            rgba(0, 0, 0, 0.20)
+        ),
+        url('imagens/banner.jpg');
+
+    background-position: center;
+    background-size: cover;
+    color: var(--branco);
+}
+
+.hero-conteudo {
+    max-width: 750px;
+    animation: aparecer 1s ease;
+}
+
+.hero h1 {
+    font-size: clamp(42px, 6vw, 78px);
+    line-height: 1.15;
+    margin: 25px 0;
+}
+
+.hero p {
+    max-width: 550px;
+    font-size: 17px;
+    color: #e5e5e5;
+    margin-bottom: 35px;
+}
+
+.hero a {
+    margin: 0 12px 12px 0;
+}
+
+/* SOBRE O SALÃO */
+
+.sobre {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 70px;
+    background-color: var(--bege);
+}
+
+.sobre-imagem img {
+    height: 500px;
+    box-shadow: 18px 18px 0 var(--dourado);
+}
+
+.sobre-conteudo p {
+    margin-bottom: 20px;
+    color: var(--cinza);
+}
+
+.sobre-conteudo .btn-principal {
+    margin-top: 15px;
+}
+
+/* SERVIÇOS */
+
+.servicos {
+    text-align: center;
+}
+
+.servicos > p {
+    color: var(--cinza);
+}
+
+.servicos-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    margin-top: 50px;
+}
+
+.servico-card {
+    background-color: var(--branco);
+    border: 1px solid #eeeeee;
+    overflow: hidden;
+    padding-bottom: 30px;
+    transition: 0.4s;
+}
+
+.servico-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 40px #00000015;
+}
+
+.servico-card img {
+    height: 340px;
+}
+
+.servico-card h3 {
+    font-size: 30px;
+    margin: 25px 0 15px;
+}
+
+.servico-card p {
+    padding: 0 25px;
+    font-size: 14px;
+    color: var(--cinza);
+}
+
+.servico-card a {
+    display: inline-block;
+    color: #99733b;
+    border-bottom: 1px solid var(--dourado);
+    margin-top: 20px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+/* GALERIA */
+
+.galeria {
+    background-color: var(--bege);
+    text-align: center;
+}
+
+.galeria-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    margin-top: 40px;
+}
+
+.galeria-container img {
+    height: 310px;
+    transition: 0.4s;
+}
+
+.galeria-container img:hover {
+    transform: scale(1.03);
+    filter: brightness(0.85);
+}
+
+/* AGENDAMENTO */
+
+.agendamento {
+    background-color: var(--preto);
+    color: var(--branco);
+    text-align: center;
+}
+
+.agendamento p {
+    color: #cccccc;
+}
+
+#form-agendamento {
+    max-width: 650px;
+    margin: 40px auto 0;
+    padding: 40px;
+    background-color: #25211e;
+    text-align: left;
+    border: 1px solid #ffffff15;
+}
+
+#form-agendamento label {
+    display: block;
+    font-size: 13px;
+    margin-bottom: 8px;
+}
+
+#form-agendamento input,
+#form-agendamento select {
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 22px;
+    border: 1px solid #555555;
+    background-color: #322d29;
+    color: var(--branco);
+    font-family: inherit;
+    font-size: 14px;
+    color-scheme: dark;
+}
+
+#form-agendamento input:focus,
+#form-agendamento select:focus {
+    outline: 1px solid var(--dourado);
+    border-color: var(--dourado);
+}
+
+#form-agendamento button {
+    width: 100%;
+}
+
+/* PERGUNTAS FREQUENTES */
+
+.faq {
+    max-width: 1100px;
+    margin: auto;
+}
+
+.faq h2 {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.faq details {
+    padding: 22px;
+    margin-bottom: 15px;
+    border: 1px solid #e5e5e5;
+    background-color: #fafafa;
+}
+
+.faq summary {
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.faq details p {
+    padding-top: 15px;
+    color: var(--cinza);
+}
+
+.faq details[open] {
+    border-color: var(--dourado);
+}
+
+/* CONTATO */
+
+.contato {
+    text-align: center;
+    background-color: var(--bege);
+}
+
+.contato-container {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    align-items: center;
+    gap: 40px;
+    margin-top: 40px;
+}
+
+.contato-info h3 {
+    font-size: 32px;
+}
+
+.contato-info p {
+    margin: 20px 0;
+}
+
+.contato iframe {
+    border-radius: 5px;
+}
+
+/* RODAPÉ */
+
+.rodape {
+    background-color: var(--preto);
+    color: #cccccc;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.rodape h2 {
+    color: var(--dourado);
+    font-size: 38px;
+    letter-spacing: 5px;
+}
+
+.rodape p {
+    font-size: 13px;
+    margin: 12px 0;
+}
+
+/* BOTÃO FLUTUANTE */
+
+.whatsapp-flutuante {
+    position: fixed;
+    right: 25px;
+    bottom: 25px;
+    z-index: 999;
+    padding: 16px 25px;
+    background-color: #128c4a;
+    color: var(--branco);
+    font-weight: 600;
+    font-size: 14px;
+    border-radius: 50px;
+    box-shadow: 0 5px 20px #00000030;
+    transition: 0.3s;
+}
+
+.whatsapp-flutuante:hover {
+    background-color: #0d703b;
+    transform: translateY(-5px);
+}
+
+/* ANIMAÇÕES */
+
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+:focus-visible {
+    outline: 3px solid var(--dourado);
+    outline-offset: 4px;
+}
+
+/* RESPONSIVIDADE PARA TABLETS */
+
+@media (max-width: 1024px) {
+
+    .cabecalho {
+        padding: 20px 4%;
+    }
+
+    nav {
+        gap: 15px;
+    }
+
+    section {
+        padding: 70px 5%;
+    }
+
+    .sobre {
+        gap: 35px;
+    }
+
+    .servicos-container {
+        gap: 15px;
+    }
+
+    .servico-card img {
+        height: 280px;
+    }
+
+}
+
+/* RESPONSIVIDADE PARA CELULARES */
+
+@media (max-width: 768px) {
+
+    .cabecalho {
+        padding: 18px 5%;
+    }
+
+    .logo {
+        font-size: 26px;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .cabecalho .btn-agendar {
+        display: none;
+    }
+
+    nav {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        padding: 25px;
+        background-color: var(--preto);
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav.ativo {
+        display: flex;
+    }
+
+    section {
+        padding: 65px 6%;
+    }
+
+    .hero {
+        min-height: 80vh;
+        text-align: center;
+        justify-content: center;
+    }
+
+    .hero h1 {
+        font-size: 44px;
+    }
+
+    .hero p {
+        font-size: 15px;
+    }
+
+    .hero a {
+        display: block;
+        margin: 15px 0;
+    }
+
+    .sobre,
+    .servicos-container,
+    .contato-container {
+        grid-template-columns: 1fr;
+    }
+
+    .sobre-imagem img {
+        height: 350px;
+        box-shadow: 10px 10px 0 var(--dourado);
+    }
+
+    .sobre-conteudo {
+        text-align: center;
+    }
+
+    .servico-card img {
+        height: 330px;
+    }
+
+    .galeria-container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+    }
+
+    .galeria-container img {
+        height: 190px;
+    }
+
+    #form-agendamento {
+        padding: 25px;
+    }
+
+    .whatsapp-flutuante {
+        right: 15px;
+        bottom: 15px;
+    }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+}

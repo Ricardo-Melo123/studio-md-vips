@@ -1,0 +1,373 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Studio MD VIPS - Salão de beleza especializado em cabelo, manicure e pedicure.">
+
+    <title>Studio MD VIPS | Beleza e Estilo</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- CABEÇALHO -->
+
+    <header class="cabecalho">
+
+        <a href="#inicio" class="logo">
+            MD VIPS
+            <span>STUDIO DE BELEZA</span>
+        </a>
+
+        <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menu" aria-expanded="false">
+            ☰
+        </button>
+
+        <nav id="menu">
+            <a href="#inicio">Início</a>
+            <a href="#sobre">Sobre nós</a>
+            <a href="#servicos">Serviços</a>
+            <a href="#galeria">Galeria</a>
+            <a href="#contato">Contato</a>
+        </nav>
+
+        <a href="#agendamento" class="btn-agendar">
+            Agende seu horário
+        </a>
+
+    </header>
+
+    <main>
+
+        <!-- BANNER PRINCIPAL -->
+
+        <section id="inicio" class="hero">
+
+            <div class="hero-conteudo">
+
+                <span class="subtitulo">
+                    STUDIO MD VIPS
+                </span>
+
+                <h1>
+                    Realce sua beleza.
+                    Valorize sua essência.
+                </h1>
+
+                <p>
+                    Transforme seu visual e viva uma experiência
+                    especial de beleza e autocuidado.
+                </p>
+
+                <a href="#agendamento" class="btn-principal">
+                    Agendar meu horário
+                </a>
+
+                <a href="#servicos" class="btn-secundario">
+                    Conheça nossos serviços
+                </a>
+
+            </div>
+
+        </section>
+
+        <!-- SOBRE O SALÃO -->
+
+        <section id="sobre" class="sobre">
+
+            <div class="sobre-imagem">
+                <img src="imagens/salao.jpg" alt="Interior do salão de beleza">
+            </div>
+
+            <div class="sobre-conteudo">
+
+                <span class="subtitulo">QUEM SOMOS</span>
+
+                <h2>Beleza, cuidado e autoestima</h2>
+
+                <p>
+                    O Studio MD VIPS é um espaço dedicado
+                    à beleza e ao bem-estar.
+                </p>
+
+                <p>
+                    Oferecemos serviços de cabelo, manicure
+                    e pedicure, valorizando o estilo e a
+                    personalidade de cada cliente.
+                </p>
+
+                <a href="#contato" class="btn-principal">
+                    Conheça nosso espaço
+                </a>
+
+            </div>
+
+        </section>
+
+        <!-- SERVIÇOS -->
+
+        <section id="servicos" class="servicos">
+
+            <span class="subtitulo">CUIDADOS ESPECIAIS</span>
+
+            <h2>Nossos serviços</h2>
+
+            <p>Escolha o cuidado perfeito para você.</p>
+
+            <div class="servicos-container">
+
+                <article class="servico-card">
+
+                    <img src="imagens/cabelo.jpg" alt="Cuidado profissional com os cabelos" loading="lazy">
+
+                    <h3>Cabelo</h3>
+
+                    <p>
+                        Cuidados para valorizar seus cabelos
+                        e transformar seu visual.
+                    </p>
+
+                    <a href="#agendamento">Agendar serviço</a>
+
+                </article>
+
+                <article class="servico-card">
+
+                    <img src="imagens/manicure.jpg" alt="Unhas das mãos bem cuidadas" loading="lazy">
+
+                    <h3>Manicure</h3>
+
+                    <p>
+                        Unhas bonitas e bem cuidadas,
+                        com atenção a cada detalhe.
+                    </p>
+
+                    <a href="#agendamento">Agendar serviço</a>
+
+                </article>
+
+                <article class="servico-card">
+
+                    <img src="imagens/pedicure.jpg" alt="Unhas dos pés bem cuidadas" loading="lazy">
+
+                    <h3>Pedicure</h3>
+
+                    <p>
+                        Beleza, cuidado e conforto
+                        para seus pés.
+                    </p>
+
+                    <a href="#agendamento">Agendar serviço</a>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- GALERIA -->
+
+        <section id="galeria" class="galeria">
+
+            <span class="subtitulo">BELEZA EM CADA DETALHE</span>
+
+            <h2>Inspire-se</h2>
+
+            <div class="galeria-container">
+
+                <img src="imagens/galeria1.jpg" alt="Inspiração de cabelo" loading="lazy">
+
+                <img src="imagens/galeria2.jpg" alt="Inspiração de manicure" loading="lazy">
+
+                <img src="imagens/galeria3.jpg" alt="Inspiração de pedicure" loading="lazy">
+
+                <img src="imagens/galeria4.jpg" alt="Inspiração de beleza" loading="lazy">
+
+                <img src="imagens/galeria5.jpg" alt="Inspiração de esmaltação" loading="lazy">
+
+                <img src="imagens/galeria6.jpg" alt="Inspiração de penteado" loading="lazy">
+
+            </div>
+
+        </section>
+
+        <!-- AGENDAMENTO -->
+
+        <section id="agendamento" class="agendamento">
+
+            <span class="subtitulo">RESERVE SEU MOMENTO</span>
+
+            <h2>Agende seu horário</h2>
+
+            <p>
+                Preencha os dados para solicitar seu atendimento.
+            </p>
+
+            <form id="form-agendamento">
+
+                <label for="nome">Seu nome</label>
+
+                <input
+                    type="text"
+                    id="nome"
+                    placeholder="Digite seu nome"
+                    required
+                >
+
+                <label for="servico">Serviço desejado</label>
+
+                <select id="servico" required>
+
+                    <option value="">Selecione um serviço</option>
+                    <option value="Cabelo">Cabelo</option>
+                    <option value="Manicure">Manicure</option>
+                    <option value="Pedicure">Pedicure</option>
+                    <option value="Manicure e Pedicure">
+                        Manicure e Pedicure
+                    </option>
+
+                </select>
+
+                <label for="data">Data desejada</label>
+
+                <input type="date" id="data" required>
+
+                <label for="horario">Horário desejado</label>
+
+                <input type="time" id="horario" required>
+
+                <button type="submit" class="btn-principal">
+                    Solicitar pelo WhatsApp
+                </button>
+
+            </form>
+
+        </section>
+
+        <!-- PERGUNTAS FREQUENTES -->
+
+        <section id="faq" class="faq">
+
+            <h2>Perguntas frequentes</h2>
+
+            <details>
+
+                <summary>Como faço para agendar?</summary>
+
+                <p>
+                    Utilize nosso formulário de agendamento
+                    para solicitar um horário.
+                </p>
+
+            </details>
+
+            <details>
+
+                <summary>Quais serviços vocês oferecem?</summary>
+
+                <p>
+                    Oferecemos serviços de cabelo,
+                    manicure e pedicure.
+                </p>
+
+            </details>
+
+            <details>
+
+                <summary>Onde fica o salão?</summary>
+
+                <p>
+                    Estamos localizados na Rua Itapiji, 130.
+                </p>
+
+            </details>
+
+            <details>
+
+                <summary>Como consultar os valores?</summary>
+
+                <p>
+                    Entre em contato para consultar
+                    os valores dos serviços.
+                </p>
+
+            </details>
+
+        </section>
+
+        <!-- CONTATO -->
+
+        <section id="contato" class="contato">
+
+            <span class="subtitulo">VENHA NOS VISITAR</span>
+
+            <h2>Conheça nosso espaço</h2>
+
+            <div class="contato-container">
+
+                <div class="contato-info">
+
+                    <h3>Studio MD VIPS</h3>
+
+                    <p>Rua Itapiji, 130</p>
+
+                    <a
+                        href="https://www.google.com/maps/search/?api=1&query=Rua+Itapiji+130"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="btn-principal"
+                    >
+                        Como chegar
+                    </a>
+
+                </div>
+
+                <iframe
+                    src="https://maps.google.com/maps?q=Rua%20Itapiji%20130&t=&z=16&ie=UTF8&iwloc=&output=embed"
+                    title="Localização do Studio MD VIPS"
+                    width="100%"
+                    height="350"
+                    style="border:0;"
+                    loading="lazy"
+                    allowfullscreen>
+                </iframe>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- RODAPÉ -->
+
+    <footer class="rodape">
+
+        <h2>MD VIPS</h2>
+
+        <p>STUDIO DE BELEZA</p>
+
+        <p>Realçando sua beleza em cada detalhe.</p>
+
+        <p>
+            © 2026 Studio MD VIPS.
+            Todos os direitos reservados.
+        </p>
+
+        <p>Desenvolvido por RM Web Solutions.</p>
+
+    </footer>
+
+    <!-- BOTÃO FLUTUANTE -->
+
+    <a href="#agendamento" class="whatsapp-flutuante" aria-label="Solicitar agendamento">
+        Agendar
+    </a>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
